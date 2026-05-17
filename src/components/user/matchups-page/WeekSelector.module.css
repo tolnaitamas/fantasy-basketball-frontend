@@ -1,0 +1,37 @@
+.weekSelector {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: white;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.weekButton {
+    background: none;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 6px;
+    font-weight: bold;
+    color: #64748b;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.weekButton:hover {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+.activeWeek {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.activeWeek:hover {
+    background-color: #2563eb;
+    color: white;
+}

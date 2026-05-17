@@ -1,0 +1,33 @@
+.section {
+    background-color: #242424;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.section h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+.rosterList {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.errorContainer {
+    background-color: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #f87171;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(220, 38, 38, 0.1);
+    margin-top: 1rem;
+}

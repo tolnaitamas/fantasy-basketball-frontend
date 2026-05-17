@@ -1,0 +1,63 @@
+.container {
+    text-align: center;
+    padding: 4rem 2rem;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    background-color: #f8fafc;
+}
+
+.title {
+    font-size: 4rem;
+    color: #ef4444;
+    margin-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+.subtitle {
+    color: #1e293b;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.description {
+    color: #64748b;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.errorDetail {
+    font-style: italic;
+    color: #94a3b8;
+    margin-bottom: 2.5rem;
+    background-color: #f1f5f9;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+}
+
+.backBtn {
+    padding: 0.8rem 1.5rem;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        transform 0.1s ease;
+    box-shadow: 0 4px 6px rgba(59, 130, 246, 0.2);
+}
+
+.backBtn:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+.backBtn:active {
+    transform: translateY(0);
+}

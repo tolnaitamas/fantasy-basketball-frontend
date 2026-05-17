@@ -1,0 +1,122 @@
+.card {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 1rem;
+}
+
+.playerImage {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #f8fafc;
+    border: 2px solid #e2e8f0;
+}
+
+.headerInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.playerName {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #0f172a;
+}
+
+.idBadge {
+    align-self: flex-start;
+    background-color: #f1f5f9;
+    color: #64748b;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    background-color: #f8fafc;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.detailRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.label {
+    color: #64748b;
+}
+
+.positionBadge {
+    background-color: #e0f2fe;
+    color: #0284c7;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+}
+
+.urlCode {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    font-family: monospace;
+}
+
+.actionButtons {
+    display: flex;
+    gap: 1rem;
+}
+
+.editBtn,
+.deleteBtn {
+    flex: 1;
+    padding: 0.6rem;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+}
+
+.editBtn {
+    background-color: white;
+    color: #3b82f6;
+    border-color: #93c5fd;
+}
+
+.editBtn:hover {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.deleteBtn {
+    background-color: white;
+    color: #ef4444;
+    border-color: #fca5a5;
+}
+
+.deleteBtn:hover {
+    background-color: #ef4444;
+    color: white;
+}

@@ -1,0 +1,75 @@
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    backdrop-filter: blur(2px);
+}
+
+.modalContent {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.modalContent h2 {
+    margin-top: 0;
+    color: #0f172a;
+    margin-bottom: 1rem;
+}
+
+.modalBody {
+    color: #475569;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+
+.modalActions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.cancelBtn,
+.confirmBtn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: opacity 0.2s;
+}
+
+.cancelBtn {
+    background-color: #e2e8f0;
+    color: #475569;
+}
+
+.cancelBtn:hover {
+    background-color: #cbd5e1;
+}
+
+.confirmBtn {
+    background-color: #ef4444;
+    color: white;
+}
+
+.confirmBtn:hover {
+    background-color: #dc2626;
+}
+
+.confirmBtn:disabled,
+.cancelBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

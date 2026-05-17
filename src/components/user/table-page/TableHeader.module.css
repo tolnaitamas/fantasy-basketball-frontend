@@ -1,0 +1,16 @@
+.header {
+    padding: 2rem;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.header p {
+    color: white;
+    font-size: 1.1rem;
+}

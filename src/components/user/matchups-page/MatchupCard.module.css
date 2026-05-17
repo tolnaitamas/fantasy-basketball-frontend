@@ -1,0 +1,92 @@
+.matchupCard {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.matchupCard:hover {
+    transform: translateY(-3px);
+    border-color: #cbd5e1;
+}
+
+.team {
+    display: flex;
+    align-items: center;
+    color: #475569;
+}
+
+.teamRight {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.teamName {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.winner .teamName {
+    color: #0f172a;
+    font-weight: 800;
+}
+
+.scoreboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    background-color: #f8fafc;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    min-width: 150px;
+    margin: 0 1rem;
+}
+
+.score {
+    font-size: 1.5rem;
+    color: #64748b;
+}
+
+.boldScore {
+    font-weight: 900;
+    color: #15803d;
+    font-size: 1.6rem;
+}
+
+.divider {
+    color: #94a3b8;
+    font-weight: bold;
+}
+
+.upcoming {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+    .matchupCard {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .teamRight {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .team {
+        justify-content: center;
+        text-align: center;
+    }
+}

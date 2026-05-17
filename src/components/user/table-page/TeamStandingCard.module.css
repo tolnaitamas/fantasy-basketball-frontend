@@ -1,0 +1,119 @@
+.teamCard {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease-in-out;
+}
+
+.teamCard:hover {
+    transform: translateX(5px);
+    border-color: #cbd5e1;
+}
+
+.rankBadge {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #94a3b8;
+    width: 60px;
+    text-align: center;
+    margin-right: 1.5rem;
+}
+
+.teamCard:nth-child(1) .rankBadge {
+    color: #fbbf24;
+}
+
+.teamCard:nth-child(2) .rankBadge {
+    color: #94a3b8;
+}
+
+.teamCard:nth-child(3) .rankBadge {
+    color: #b45309;
+}
+
+.teamInfo {
+    flex-grow: 1;
+}
+
+.teamName {
+    margin: 0 0 0.4rem 0;
+    color: #0f172a;
+    font-size: 1.4rem;
+}
+
+.username {
+    color: #64748b;
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+.statsContainer {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.statBox,
+.statBoxHighlight {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 80px;
+}
+
+.statBoxHighlight {
+    background-color: #f0fdf4;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    border: 1px solid #bbf7d0;
+}
+
+.statLabel {
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #64748b;
+    margin-bottom: 0.3rem;
+}
+
+.statBoxHighlight .statLabel {
+    color: #166534;
+}
+
+.statValue {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #334155;
+}
+
+.statBoxHighlight .statValue {
+    color: #15803d;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .teamCard {
+        flex-direction: column;
+        align-items: flex-start;
+        position: relative;
+    }
+
+    .rankBadge {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        margin: 0;
+        text-align: right;
+    }
+
+    .statsContainer {
+        margin-top: 1.5rem;
+        width: 100%;
+        justify-content: space-between;
+    }
+}

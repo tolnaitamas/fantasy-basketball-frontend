@@ -1,0 +1,108 @@
+.header {
+    width: auto;
+    height: 70px;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1e293b;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #f8fafc;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.nav {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.list {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.list a {
+    text-decoration: none;
+    color: #94a3b8;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 0.5rem 0;
+    transition: color 0.2s ease-in-out;
+    position: relative;
+}
+
+.list a:hover {
+    color: #f8fafc;
+}
+
+.list a.active {
+    color: #fbbf24;
+}
+
+.list a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #fbbf24;
+    border-radius: 2px;
+}
+
+.draftLink {
+    color: #ef4444 !important;
+}
+
+.draftLink.active {
+    color: #f87171 !important;
+}
+.draftLink.active::after {
+    background-color: #f87171 !important;
+}
+
+.userMenu {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.username {
+    color: #cbd5e1;
+    font-size: 0.9rem;
+}
+
+.username strong {
+    color: white;
+}
+
+.logoutBtn {
+    background-color: transparent;
+    color: #f87171;
+    border: 1px solid #f87171;
+    padding: 0.4rem 1rem;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.logoutBtn:hover {
+    background-color: #f87171;
+    color: white;
+}

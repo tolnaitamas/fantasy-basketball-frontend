@@ -1,0 +1,70 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.headerInfo {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.headerInfo h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.pickBadge {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.turnIndicator h2 {
+    margin: 0;
+}
+
+.headerWaiting {
+    background-color: #475569;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.headerMyTurn {
+    background-color: #16a34a;
+    box-shadow: 0 0 20px rgba(22, 163, 74, 0.4);
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 0.8;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.pulsingText {
+    animation: pulse 1.5s infinite;
+}
+
+@media (max-width: 900px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+}

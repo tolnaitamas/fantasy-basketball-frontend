@@ -1,0 +1,30 @@
+.tabs {
+    display: flex;
+    background-color: #e2e8f0;
+}
+
+.tab,
+.activeTab {
+    flex: 1;
+    padding: 1rem 0;
+    border: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab {
+    background-color: transparent;
+    color: #64748b;
+}
+
+.tab:hover {
+    background-color: #cbd5e1;
+    color: #334155;
+}
+
+.activeTab {
+    background-color: white;
+    color: #2563eb;
+}
